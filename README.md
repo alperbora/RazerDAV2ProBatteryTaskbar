@@ -1,4 +1,4 @@
-# Razer DAV2 Pro Battery Taskbar
+# Razer DeathAdder V2 Pro Battery Taskbar
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-blue.svg)
